@@ -1,0 +1,45 @@
+<View>
+  <!-- Episode & segment metadata header -->
+  <View style="background:#f8f9fa;padding:10px;border-radius:8px;margin-bottom:15px">
+    <Header name="episode_header" value="$episode_name" style="font-size:18px;font-weight:bold;color:#333"/>
+    <View style="display:flex;gap:20px;margin-top:5px">
+      <Text name="segment_info" value="Segment #$segment_index  |  $start_time to $end_time" style="color:#666;font-size:14px"/>
+    </View>
+  </View>
+
+  <!-- Original transcription (read-only reference) -->
+  <View style="margin-bottom:15px">
+    <Header value="Original Transcription (reference)" style="font-size:16px;color:#999"/>
+    <View style="background:#f0f0f0;padding:10px;border-radius:6px;border-left:4px solid #ccc;max-height:300px;overflow-y:auto">
+      <HyperText name="original" value="$original" style="font-size:14px"/>
+    </View>
+  </View>
+
+  <!-- Audio player -->
+  <View style="margin-bottom:15px">
+    <Header value="Audio Segment" style="font-size:16px"/>
+    <Audio name="audio" value="$audio"/>
+  </View>
+
+  <!-- Corrected transcription (single text box, pre-filled) -->
+  <View style="background:#e3f2fd;padding:15px;border-radius:8px;margin-bottom:15px">
+    <Header value="Corrected Transcription" style="font-size:18px;color:#1565c0"/>
+    <TextArea name="transcript" toName="audio" value="$prefilled_transcript" rows="8" showSubmitButton="false" style="font-size:14px"/>
+  </View>
+
+  <!-- Notes (at the end) -->
+  <View style="margin-top:25px;border-top:1px solid #e0e0e0;padding-top:15px">
+    <Header value="Notes (optional)" style="font-size:16px"/>
+    <TextArea name="notes" toName="audio" rows="2" showSubmitButton="false" placeholder="Any comments about this segment..." style="font-size:14px"/>
+  </View>
+
+  <!-- Status (at the end) -->
+  <View style="margin-top:15px">
+    <Header value="Status" style="font-size:16px"/>
+    <Choices name="status" toName="audio" choice="single" required="true" showInline="true">
+      <Choice value="done" selected="true"/>
+      <Choice value="done_follow_up"/>
+      <Choice value="not_done"/>
+    </Choices>
+  </View>
+</View>
