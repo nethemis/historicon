@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "created_at": "2026-06-22T11:47:31.455002Z",
+  "updated_at": "2026-06-22T11:47:31.627822Z",
+  "config": {
+    "files_per_aggregate": 15,
+    "source_dir": "transcripts_processed"
+  },
+  "aggregates": {
+    "aggregate_001.txt": {
+      "files": [
+        "217._Ιστορία_της_Μαφίας_Lucky_Luciano.txt",
+        "218._Ιστορία_της_Μαφίας_Frank_Costello_o_Πρωθυπουργός.txt",
+        "219._Ιστορία_της_Μαφίας_Η_δίκη_της_Επιτροπής.txt",
+        "220._Ιστορία_της_Μαφίας_John_Gotti_o_Teflon_Don.txt",
+        "221._Κύπρος_και_ο_πόλεμος_των_Λομβαρδών_(Guest_Storyteller_Antonis_Leontiou_Part_1).txt",
+        "222._Ο_πόλεμος_των_Λομβαρδών_Η_Αυτοκρατορία_αντεπιτίθεται_(_Guest_Storyteller_Antonis_Leontiou_Part_2).txt",
+        "223._Η_ιστορία_της_μάγισσας_Μπελ_(Live_Moutoulas_Pumpkin_Festival).txt",
+        "224._Το_Σχέδιο_Αυνάν_(Special_Guest_Maria_Papacosta_Live_Cyprus_Comedy_Festival).txt",
+        "226._Hulk_Hogan_(Part_1_of_2).txt",
+        "227._Hulk_Hogan_part_2_of_2_(Special_Guest_Aristotelis_Rigas).txt",
+        "228._Holiday_Special_Part_1_(Special_guests_Zacharias_Zanettou_Champis).txt",
+        "229._Jefferey_Epstein_Part_2_(Guests_Zacharias_Zanettou_Champis).txt",
+        "230._Οι_γυναίκες_που_τόλμησαν_να_τρέξουν_(Special_Guests_Rock_Island_Events).txt",
+        "240._Σέκτες_ΝΧΙVM_(Part_1_of_2).txt",
+        "241._Σέκτες_ΝΧΙVM_(Part_2_of_2).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.465255Z",
+      "file_count": 15
+    },
+    "aggregate_002.txt": {
+      "files": [
+        "245._Πέτρος_ο_Β_και_οι_Φουλ_Γάροι_(Guest_Storyteller_Antonis_Leontiou_-_Part_1_of_2).txt",
+        "246._Πέτρος_ο_Β_και_οι_Φουλ_Γάροι_(Guest_Storyteller_Antonis_Leontiou_-_Part_2_of_2).txt",
+        "247._I_will_always_love_you_Η_ιστορία_της_Ντόλι_Πάρτον_(Live_Femme_Fest).txt",
+        "248._Ο_μεγάλος_περίπατος_του_Tony_Kiritsis_(Live_ΕνΑθηναις_theatre_Athens).txt",
+        "249._Όσκαρ_Σπεκ_Ο_άνθρωπος_και_το_κανό_του_(Live_Ermis_Aradippou).txt",
+        "250._Acali_H_σχεδία_του_σεξ_(Live_Dionysos_Theatre).txt",
+        "251._Hetty_Green_H_βασίλισσα_της_Wall_Street_(Live_Kapetanios_Hotel).txt",
+        "(Corrected_Audio)_Γ._Κοσκωτάς_Το_σκάνδαλο_που_συγκλόνισε_την_Ελλάδα.txt",
+        "02._Υποσημείωση_Kim_Alexis_Trump_και_life-coaching.txt",
+        "1821_Η_επανάσταση_των_fake_news.txt",
+        "2023_Rewind.txt",
+        "214._Τα_δύο_αδέλφια_σε_ένα_παπούτσι.txt",
+        "215._To_πρώτο_cancel_της_Κυπριακής_τηλεόρασης.txt",
+        "225._Το_πρώτο_αυτοκίνητο_στην_Κύπρο.txt",
+        "231._Best_of_2025.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.473269Z",
+      "file_count": 15
+    },
+    "aggregate_003.txt": {
+      "files": [
+        "232._Ποιος_ήταν_ο_Neo.txt",
+        "235._Η_τουλιπομανία_του_1637.txt",
+        "236._Οι_γυναίκες_επιστρέφουν.txt",
+        "236._Οι_γυναίκες_που_γέννησαν_τον_πόνο_(feat._Birth_Forward).txt",
+        "239._Σέκτες_Η_τρομοκρατία_της_Aum_Shinrikyo.txt",
+        "243._Ωνασουμπι_Η_θεότρελη_ιστορία_του_Nasubi_και_το_πιο_διαβολικό_τηλεπαιχνίδι_(Guest_Storyteller_Tasos_Constantinou).txt",
+        "244._Daniel_Dancer_ο_μεγαλύτερος_τσιγκούνης.txt",
+        "253._Ford_με_σπασμένα_φρένα_(Live_ETHAL_Theatre_in_Limassol).txt",
+        "5_ιστορίες_πριν_το_πρόγευμα.txt",
+        "6_ώρες_στην_Κόλαση_Η_ιστορία_του_Ρόι_Μπεναβίτεζ_(Guest_Storyteller_1001_Τρόποι_Να_Πεθάνεις).txt",
+        "A_ΦΟΙ_Λαμπριανού_εκτελούνται_κουτσοδούλια_και_ανθρώποι.txt",
+        "Ad_Astra_per_Aspera_Η_ιστορία_του_Willie_Johnson_(feat._Ιδιαίτερος_Τύπος).txt",
+        "Adrian_Carton_de_Wiart_Ο_αθάνατος_στρατιώτης.txt",
+        "Ah_Ying_Gee_Sung_L.F.E..txt",
+        "Asa_K._Jennings_Ο_ήρωας_της_Σμύρνης_(guest_storyteller_Constantinos_Papaleontiou.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.484119Z",
+      "file_count": 15
+    },
+    "aggregate_004.txt": {
+      "files": [
+        "Best_of_2024.txt",
+        "Bonus_-_O_Πί_Ντης_το_βαπόρι_απ_το_Μανχάταν_και_ο_οργασμός_του_δικαστηρίου.txt",
+        "Bonus_-_Η_δίκη_του_P._Diddy_ξεκινά_(Guest_Zacharias_Zanettou).txt",
+        "Bonus_-_Ξεγλιστρώντας_από_τη_δικαιοσύνη.txt",
+        "Bonus_-_Ο_Άγνωστος_Ράπερ_το_Hall_of_Fame_και_από_Δευτέρα_δίαιτα.txt",
+        "Bonus_-_Ομπάμα_έκστασι_και_η_πιο_χαρούμενη_καθαρίστρια_στο_κόσμο.txt",
+        "Bonus_-_Τελικές_αγορεύσεις_ότι_αρχίζει_ωραία_τελειώνει_με_baby_oil.txt",
+        "Bonus_-_Το_ελαιόλαδο_της_Αννίτας_o_νόθος_γιός_του_Α._Φέργκιουσον_και_ο_προσωπικός_τσακριστής.txt",
+        "Bonus_Episode_Η_άνοδος_και_η_πτώση_του_P._Diddy_(Special_guest_Zacharias_Zannetou).txt",
+        "Captain_India_and_Irou-Man_(guest_Adamos_Ignatiou).txt",
+        "Chester_Barnett_O_κλόουν_που_έκανε_όλη_την_Κύπρο_να_γελάσει.txt",
+        "Chris_Ioannides.txt",
+        "Cyril_η_μασκότ_που_έπαιρνε_κεφάλια.txt",
+        "Dominion_Manufacturing_Το_πρώτο_οικονομικό_σκάνδαλο_της_Κύπρου.txt",
+        "DuoGlifo_Μαθαίνοντας_ξένες_γλώσσες_(Guest_Storyteller_Andreas_Theopemptou).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.491558Z",
+      "file_count": 15
+    },
+    "aggregate_005.txt": {
+      "files": [
+        "Elon_Musk_O_Brain_χωρίς_τον_Pinky.txt",
+        "Elon_Musk_Η_κρίση_θέλει_ηγέτη_(Μέρος_Β).txt",
+        "Elon_Musk_Το_μαννοί-φεστο_(Μέρος_4ο).txt",
+        "Epstein_Files_Τι_είναι_χειρότερο_από_ένα_νησί_με_παιδεραστές.txt",
+        "Epstein_το_λαθρεμπόριο_των_Κόντρας_και_το_διεθνές_κατασκοπευτικό_δίκτυο.txt",
+        "Fake_it_till_you_make_it_Ο_θεούλης_Wilhem_Voigt_(Guest_Storyteller_Gina_Xenophontos).txt",
+        "Foxy_Fox.txt",
+        "Franο_Selak_O_πιο_τυχερός()_άνθρωπος_στον_κόσμο_(Guest_storyteller_Demetris_Hadjigeorgiou).txt",
+        "Gamestop_Όταν_τα_memes_γονάτισαν_την_Wall_Street.txt",
+        "George_Santos_Ο_πολιτικός_που_χρειάζεται_η_Κύπρος_μας.txt",
+        "H_Νόρμα_ΜακΚόρβι_και_οι_αμβλώσεις_στην_Κύπρο.txt",
+        "H_αγία_που_έκοβε_κλους_(Guest_Storyteller_Miltiadis).txt",
+        "H_πτήση_KU422.txt",
+        "Han_Van_Meegeren_Ο_μεγαλύτερος_πλαστογράφος_που_έζησε_ποτέ.txt",
+        "Harry_Potter_και_Σατανισμός.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.499132Z",
+      "file_count": 15
+    },
+    "aggregate_006.txt": {
+      "files": [
+        "HistoriCon_Overtime_(με_τον_Παύλο_Παυλίδη).txt",
+        "HistoriCon_Overtime_με_Παύλο_Παυλίδη.txt",
+        "Ismet_Guney_Ο_τ_κ_που_βλέπεις_κάθε_μέρα.txt",
+        "J._Robert_Oppenheimer_Ο_καταστροφέας_των_κόσμων_(Μέρος_Ά).txt",
+        "J._Robert_Oppenheimer_Ο_καταστροφέας_των_κόσμων_(Μέρος_Β).txt",
+        "John_Capes_Ο_ναύτης_που_έπινε_πολύ.txt",
+        "Kendrick_Vs_Drake_To_beef_του_αιώνα_(Guest_Zacharias_Zannetou).txt",
+        "Kiss_me_Πέπη_one_more_time_(Guest_storyteller_Gloria_Roussou).txt",
+        "Looking_Back_In_Anger_Η_ταραχώδης_ιστορία_των_Oasis.txt",
+        "Martha_Wash_Η_γνωστή-άγνωστη_φωνή.txt",
+        "Monika_Ertl_Ο_εκδικητής_άγγελος_του_Τσε_Γκεβάρα_(Live_at_Cyprus_Comedy_Festival).txt",
+        "New_Year_Wrap_Up.txt",
+        "O_Alexander_Balmaceda_και_τα_τα_τρισάθλια_λογοπαίγνια_(Guest_Storyteller_Demetris_Hadjigeorgiou).txt",
+        "O_Mr_Πρωταπριλιά_Ο_άνθρωπος_που_έκανε_φάρσες_(guest_storyteller_Δημητρης_Χατζηγεωργιου).txt",
+        "O_Αγγελάκας_η_ερώτηση_και_το_twist_στο_τέλος_(Minisode).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.505586Z",
+      "file_count": 15
+    },
+    "aggregate_007.txt": {
+      "files": [
+        "O_διάσημος_παράνομος_Elmer_McCurdy_(Patreon_Live_at_Υφαντουργειο).txt",
+        "O_ευγενικός_κανίβαλος_(Guest_Storyteller_Adamos_Ignatiou).txt",
+        "O_θρύλος_του_Ric_Flair_(guest_storyteller_Andreas_Christofi_Μέρος_Ά).txt",
+        "O_θρύλος_του_Ric_Flair_(guest_storyteller_Andreas_Christofi_Μέρος_Β).txt",
+        "O_μεγάλος_περίπατος_του_Πλένι.txt",
+        "Overtime_(with_Pavlos_Pavlides).txt",
+        "Overtime_(με_Aντρεα_Σπλας_Κυριακου).txt",
+        "Overtime_(με_Αντρέα_Φυλακτού).txt",
+        "Overtime_(με_τον_Παύλο_Παυλίδη).txt",
+        "Overtime_is_back.txt",
+        "Overtime_με_τον_Παύλο_Παυλίδη_(Reupload).txt",
+        "Ozzy_Osbourne_(Live_at_Fengaros_Festival).txt",
+        "Pod_of_the_Rings_-_Udun.txt",
+        "Pod_of_the_Rings_Episode_5.txt",
+        "Pod_of_the_Rings_For_Adar.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.516132Z",
+      "file_count": 15
+    },
+    "aggregate_008.txt": {
+      "files": [
+        "Pod_of_the_Rings_The_Eye.txt",
+        "Pod_of_the_Rings_The_Great_Wave.txt",
+        "Porn_Rock_Οταν_η_μουσική_έσωσε_την_ελευθερία_έκφρασης.txt",
+        "REUPLOAD-_Kumite_kumite_kumite_(Guest_storyteller_Christos_Aspris).txt",
+        "Ranulph_Fiennes_Ο_τελευταίος_των_εξερευνητών.txt",
+        "Sealand_Ενα_μικρό_τρελό_κρατίδιο_(_ανάποδο_HistoriCon).txt",
+        "Sean_Combs_The_Reckoning_-_Είδαμε_φρίξαμε_σχολιάζουμε.txt",
+        "The_Mother_of_all_Demos_(guest_storyteller_Ελενα_Γεωργιου_Στρούθου).txt",
+        "The_goodest_boi_(Live_at_Satyriko).txt",
+        "Thug_Life_Η_ιστορία_του_Tupac_Shakur_(Guest_Storyteller_Zacharias_Zanettou).txt",
+        "Timothy_Dexter_Ο_χειρότερα_καλύτερος_επιχειρηματίας_που_έζησε_ποτέ.txt",
+        "To_χειρότερο_βιντεοπαιχνίδι_που_κατασκευάστηκε_ποτέ.txt",
+        "Tommy_Cooper_H_τραγωδία_ενός_κωμικού_(Live_At_Ermis_Aradippou).txt",
+        "Typhoid_Mary_O_πρώτος_ασυμπτωματικός_φορέας_(Live_stream).txt",
+        "UNIVAC_ο_πρώτος_ηλεκτρονικός_υπολογιστής_(Guest_storyteller_Elena_Strouthou).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.523722Z",
+      "file_count": 15
+    },
+    "aggregate_009.txt": {
+      "files": [
+        "Valentines_Day_Special_Καρλ_και_Ελένα.txt",
+        "Victor_Lustig_O_Βασιλιάς_της_κομπίνας_(Live_Recording_in_Limassol_sponsored_by_Foody).txt",
+        "Vivat_vivat_Petrus_Rex_(Guest_storyteller_Antonis_Leontiou).txt",
+        "Wojtek_Η_αρκούδα_που_πολέμησε_τους_Nαζί.txt",
+        "Άντρε_Το_8ο_Θαύμα_του_κόσμου.txt",
+        "Άρτεμις_Χ._Ευαγόρου_-_Συγγραφέας_Σεναριογράφος.txt",
+        "Ένα_τρελλό_τρελλό_αντιτορπιλλικό.txt",
+        "Ένας_Βίκινγκ_στο_Βυζάντιο_(Μέρος_Β)_-ReUpload.txt",
+        "Ένας_Βίκινγκ_στο_Βυζαντίο_(Μέρος_Ά).txt",
+        "Ένας_τρελλός_τρελλός_στόλος_(Live_at_Dentro).txt",
+        "Έσιει_κούσπο_στο_Κεντάκι_(Guest_Storyteller_Tasos_Constantinou).txt",
+        "Όταν_η_Κύπρος_έκανε_τα_καλλιστεία_Miss_Universe.txt",
+        "Όταν_η_Λεμεσός_πλύθηκε_με_αίμα_Ζαχαρίες_και_Κολοσσιάτες.txt",
+        "ΑΝΤΡΕΟVersations_-_Λευτέρης_Σαλωμίδης.txt",
+        "Αλέκος_Μοδινός_και_αποποινικοποίηση_ομοφυλοφιλίας.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.530887Z",
+      "file_count": 15
+    },
+    "aggregate_010.txt": {
+      "files": [
+        "Αναδρομή_στα_100_επεισόδια.txt",
+        "Αντρέας_Φυλακτού_-_Επικαιρότητα.txt",
+        "Αντρέας_Χατζήκυριακος_-_Πτήση_CY_284.txt",
+        "Αντρεας_Φυλακτου_(Επικαιροτητα).txt",
+        "Αντώνης_Πολυδώρου_-_Πάνος_Παράς.txt",
+        "Ανώνυμο_-_Μέρος_Ά_(Guest_Stelios_Anatolitis).txt",
+        "Από_τον_Καρλομάγνο_στον_Ουρανό_(Guest_Storyteller_Adamos_Ignatiou).txt",
+        "Βασίλης_Ζαχάρωφ_Ο_έμπορος_του_Θανάτου_(Μέρος_2ο).txt",
+        "Βασίλης_Ζαχάρωφ_Ο_έμπορος_του_θανάτου_(Μέρος_1ο).txt",
+        "Βερεγγάρια_ντι_Ναβάρε.txt",
+        "Γιάννης_Ιωάννου.txt",
+        "Για_τον_ΑΝΤ1_Δημήτρης_Μάμας.txt",
+        "Γιούρι_Γκαγκάριν_Ο_πρώτος_άνθρωπος_που_πήγε_στο_διάστημα.txt",
+        "Γκάρο_Γεπρέμιαν_Ο_Κύπριος_θρύλος_του_NFL.txt",
+        "Γορίλες_COVID_μετανάστες.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.538000Z",
+      "file_count": 15
+    },
+    "aggregate_011.txt": {
+      "files": [
+        "Δρ._Ελισάβετ_Κιούρτη.txt",
+        "Δυό_αδέλφια_αχώριστα.txt",
+        "ΕΚΑΣ_ΕΚΑΣ_σκέπασε_και_μας.txt",
+        "ΕΠ._05_Υποσημείωση_-_Ο_Παύλος_πάει_σε_αποστολή_(σσσ_δεν_του_το_είπαμε_ακόμα).txt",
+        "Είναι_τρελλοί_αυτοί_οι_Ρωμαίοι.txt",
+        "Ελευθερία_η_ρεμπέτισσα_(Live_Zazza).txt",
+        "Εξω-οικογενειακές_ιστορίες_(guest_storyteller_Andreas_Splash_Kyriakou).txt",
+        "Η..._τραγική_ιστορία_του_John_R._Brinkley.txt",
+        "Η_(εξώ)πραγματική_ιστορία_πίσω_από_τη_Monopoly.txt",
+        "Η_Κύπρος_και_η_προίκα.txt",
+        "Η_Νέλλη_κι_οι_αλήτες_(Guest_Maria_Papacosta).txt",
+        "Η_Πτωματική_Σύνοδος_του_897.txt",
+        "Η_αθάνατη_γυναίκα_που_πολέμησε_τον_COVID_-_Minisode.txt",
+        "Η_απίστευτη_ιστορία_πίσω_από_το_Shrek_(Guests_Champis_Damianou_Zacharias_Zannetou).txt",
+        "Η_αποκάλυψη_του_αιώνα_(και_μια_ιστορία).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.548243Z",
+      "file_count": 15
+    },
+    "aggregate_012.txt": {
+      "files": [
+        "Η_γυναίκα_που_έπεσε_από_τον_ουρανό.txt",
+        "Η_δολοφονία_Σεμπαί_και_το_μακελειό_της_Λάρνακας.txt",
+        "Η_δολοφονία_του_Γιτζάκ_Ραμπίν.txt",
+        "Η_εξαφάνιση_του_Ίγκορ_Ντιάτλοφ_(Live_Recording_sponsored_by_Foody).txt",
+        "Η_επίσκεψη_της_Βασίλισσας_Ελισάβετ_στην_Κύπρο.txt",
+        "Η_επιστροφή_του_Θρύλου_(Re-recorded_episode_feat._Marilena_Zodiatou-George_Elissaios).txt",
+        "Η_κατάρα_του_Μπέλα_Γκούτμαν_(Δεύτερο_ημίχρονο).txt",
+        "Η_κατάρα_του_Μπέλα_Γκούτμαν_(Πρώτο_ημίχρονο).txt",
+        "Η_κατάρα_των_Φον_Έλριχ_(Guest_Storyteller_Andreas_Christofi).txt",
+        "Η_κλοπή_της_σορού_του_Τ._Παπαδόπουλου.txt",
+        "Η_λίστα_του_Shitler_(Live_at_Modus_Vivendi_Holidays).txt",
+        "Η_ποντικο-Κόλαση_και_το_ψεμα_του_υπερπληθυσμού.txt",
+        "Η_πραγματική_ιστορία_πίσω_από_το_Shogun_μέρος_Ά_(Guest_Frixos_Masouras).txt",
+        "Η_πραγματική_ιστορία_πίσω_από_το_Shogun_μέρος_Β_(Guest_Frixos_Masouras).txt",
+        "Η_πρώτη_θεωρία_συνωμοσίας_(Guest_Storyteller_Elena_Strouthou).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.555257Z",
+      "file_count": 15
+    },
+    "aggregate_013.txt": {
+      "files": [
+        "Η_συμμορία_του_Χασάν_Αχμέτ_Πολύ.txt",
+        "Η_σφαγή_στο_Τζόουνστάουν_(Μέρος_3ο_από_3).txt",
+        "Η_σφαγή_στο_Τζόουνσταουν_(Μέρος_2ο_από_3).txt",
+        "Η_σφαγή_του_Jonestown_(Μέρος_1ο_από_3).txt",
+        "Η_τραγωδία_της_φρεγάτας_Μπατάβια_(Μέρος_1_από_3).txt",
+        "Η_τραγωδία_της_φρεγάτας_Μπατάβια_(Μέρος_3ο_από_3).txt",
+        "Η_τραγωδία_της_φρεγατας_Μπατάβια_(Μέρος_2_από_3).txt",
+        "Η_χειρότερη_Εθνική_ομάδα_ποδοσφαίρου_στον_κόσμο.txt",
+        "Ιάσονας_Σενέκκης_-_Οδική_ασφάλεια_και_το_κυκλοφοριακό_μέλλον_της_Κύπρου.txt",
+        "ΙστοριΚΩΝ_2022_-_Rewind.txt",
+        "ΚΩΝspiracy_Δεν_υπάρχουν_πουλιά_(Minisode).txt",
+        "ΚΩΝversations_(Summer_Edition).txt",
+        "ΚΩΝversations_-_HIV_AIDS_με_το_Χρίστο_Κρασίδη_και_δρ._Γεώργιο_Σιακαλλή.txt",
+        "ΚΩΝversations_-_ISFFC.txt",
+        "ΚΩΝversations_-_Ανδρομάχη_Σοφοκλέους.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.562943Z",
+      "file_count": 15
+    },
+    "aggregate_014.txt": {
+      "files": [
+        "ΚΩΝversations_-_Η_Αρτεμις_Χ._Ευαγόρου_και_η_Σκια_του_Οδυσσέα.txt",
+        "ΚΩΝversations_-_Μακάριος_Δρουσιώτης.txt",
+        "ΚΩΝσπίρασι_Ο_Πολ_είναι_νεκρός..txt",
+        "Καμένος_στη_μετάφραση_-_Minisode.txt",
+        "Κυπριακός_Τύπος_και_Χίτλερ.txt",
+        "Κωνσταντίνος_Χριστοφίδης_-_Υποψήφιος_πρόεδρος.txt",
+        "Κύπρος_Ο_πόλεμος_για_το_πολιτικό_διαζύγιο_(feat._Χαμπής).txt",
+        "Κώστας_Γεωργίου_Ο_ψυχοπαθής_μισθοφόρος.txt",
+        "Λούης_Πατσαλίδης.txt",
+        "Λόρδος_Βύρωνας_Ο_πρώτος_celebrity_(Guest_Storyteller_Andreas_Theopemptou).txt",
+        "Μάριος_Στυλιανού_-_Ηθοποιός.txt",
+        "Μαζί_τα_φάγαμε_Η_τραγωδία_του_Έσσεξ.txt",
+        "Μακάριος_και_Σάκης_Ρουβάς_(Live_at_HfC_sponsored_by_Cyprus_Youth_Council).txt",
+        "Μια_ζωή_γέλιο_Η_ιστορία_του_Ρόμπιν_Γουίλλιαμς_(Live_at_Black_Brick_guest_Maria_Papacosta).txt",
+        "Μιχάλης_Τυρίμος.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.574207Z",
+      "file_count": 15
+    },
+    "aggregate_015.txt": {
+      "files": [
+        "Νικόλαος_Καταλάνος_Ο_τελευταίος_των_εθνικιστών.txt",
+        "Ντίνος_Παστός_-_Cyber_Security_expert.txt",
+        "Ντοναλντ_Τραμπ_(Μέρος_Β).txt",
+        "Ντοναλντ_Τραμπ_Μέρος_Γ.txt",
+        "Ντόναλντ_Τραμπ_Ο_λαθρομετανάστης_και_το_μπουρδέλο_(Μέρος_Ά).txt",
+        "Ο_(Μιχαήλ)_Άγγελος_μου_Ο_καλλιτέχνης_του_Θεού_(Guest_Storyteller_Angelos_Ermogenous).txt",
+        "Ο_Βασιλιάς_της_πίκλας_(Live_at_Perama_με_τη_Μαρία_Παπακώστα).txt",
+        "Ο_Ιππότης_των_Κύκνων_(Minisode-ish).txt",
+        "Ο_Κοκής_ο_Πάπης_και_το_σκάνδαλο_των_εκλογών_του_1988.txt",
+        "Ο_Λέλλος_της_Λευκωσίας.txt",
+        "Ο_Λήσταρχος_Γιαλλούρης_(Minisode).txt",
+        "Ο_Μαύρος_Θάνατος_(Guest_Storyteller_Antonis_Leontiou).txt",
+        "Ο_Μεγάλος_Απατεώνας_(Guest_Storyteller_Demetris_Hadjigeorgiou).txt",
+        "Ο_Μεγάλος_Περίπατος_του_Παύλου_(Live_at_Satirikon_Theatre_sponsored_by_LEON_Beer).txt",
+        "Ο_Οργασμός_του_Μεσονυκτίου_και_άλλα_θεοπάλαβα_σχέδια_της_CIA.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.581986Z",
+      "file_count": 15
+    },
+    "aggregate_016.txt": {
+      "files": [
+        "Ο_Πάμπος_ο_Παντέλος_και_ο_Σατανάς_(Halloween_Special).txt",
+        "Ο_Ρασπούτιν_και_η_μαλαπέρδα_του_Χάους_(Live_at_Savino).txt",
+        "Ο_Σείχης_του_Νότινγχαμ.txt",
+        "Ο_Τζο_Λο(ος)_τ_αδρώπου_Μέρος_Γ_THIS_IS_CYPRUS.txt",
+        "Ο_Τζο_Λό(ος)_τ_αδρώπου_Μέρος_B.txt",
+        "Ο_Τζο_Λό(ος)_τ_αδρώπου_Μέρος_Ά.txt",
+        "Ο_άγνωστος_Βαγγέλης_Λιάρος_(Guests_ΣaiΣ_Φ._Τομπάζου.txt",
+        "Ο_άνθρωπος_που_άνοιξε_φτερούγες_(Live_at_Fengaros_Festival).txt",
+        "Ο_άνθρωπος_που_έσωζε_ζώα.txt",
+        "Ο_άνθρωπος_που_πήγε_πακέτο_(Guests_Flight_Mode_Society).txt",
+        "Ο_άνθρωπος_που_πίστευε_σε_νεράιδες_(Live_Maskarini).txt",
+        "Ο_αθάνατος_Michael_Malloy.txt",
+        "Ο_δαίμονας_της_οδού_Μπέρνερς_αριθμός_54.txt",
+        "Ο_θρύλος_της_Μελουζίνης_(sponsored_by_Zambartas_Winery).txt",
+        "Ο_θρύλος_του_Τιρινίνι_(Guest_Andreas_Sizopoulos).txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.589557Z",
+      "file_count": 15
+    },
+    "aggregate_017.txt": {
+      "files": [
+        "Ο_καρχαρίας_που_έδωσε_χείρα_βοηθείας_(Guest_Storyteller_Frixos_Masouras).txt",
+        "Ο_μεγαλύτερος_πλακατζής_(όλων)_των_γηπέδων.txt",
+        "Ο_μεγαλύτερος_ποδοσφαιριστής_όλων_των_εποχών_(feat._The_Panda_Podcast).txt",
+        "Ο_μύθος_του_καλού_μετανάστη.txt",
+        "Ο_πόλεμος_των_μάγων.txt",
+        "Ο_στρατηγός_της_Κύπρου.txt",
+        "Οι_πειρατές_της_Μεσογείου.txt",
+        "Οι_χειρότεροι_Ολυμπιακοί_που_έγιναν_ποτέ.txt",
+        "Οικογενειακές_Ιστορίες_Κορέα_Edition_(Guest_Storyteller_Demetris_Hadjigeorgiou).txt",
+        "Παγκοσμιοποίηση_Νίτσε_και_Κίσσινγκερ_(feat._Χαμπής).txt",
+        "Παγκράτιος_Μερακλής_Μητροπολίτης_ένας....txt",
+        "Πατ_Τίλμαν_Επετειακό_επεισόδιο_για_9_11.txt",
+        "ΠατρόνιΚων_-_Η_ιστορία_της_Στυλλούς_Χ..txt",
+        "Πολυξένη_και_Έλλη_Ο_φεμινισμός_στην_Κύπρο.txt",
+        "Πολυξένη_και_Έλλη_Φεμινισμός_και_Κύπρος.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.600942Z",
+      "file_count": 15
+    },
+    "aggregate_018.txt": {
+      "files": [
+        "Προσθήκη_στο_καλάθι_Μια_θεοπάλαβη_ιστορία_παρενόχλησης.txt",
+        "Πως_η_Κύπρος_δημιούργησε_τη_μοντέρνα_Eurovision_(Minisode).txt",
+        "Ρουβάς_-_Κουτ_Η_συναυλία_που_έβαλε_φωτιά_στη_Λευκωσία.txt",
+        "Ρόμπερτ_η_καταραμένη_κούκλα_(Minisode).txt",
+        "Σέκτες_Heavens_Gate.txt",
+        "Σατανάς_feat._Σεξουλιάρικα_Πιστόλια.txt",
+        "Σεξ_ναρκωτικά_και_antivirus_Η_ζωή_του_John_McAfee.txt",
+        "Σκάνδαλο_ΞΕΚΤΕ_Ο_αυτοκινητόδρομος_Λευκωσίας_-_Λεμεσού.txt",
+        "Στο_κελί_69_Το_τέλος_της_δίκης_του_Puff_Daddy.txt",
+        "Συνέντευξη_με_Αχιλλέα_Δημητριάδη.txt",
+        "Συνέντευξη_με_Μακάριο_Δρουσιώτη.txt",
+        "Σωτηρία_Μπέλλου_Η_ελεύθερη_ρεμπέτισσα.txt",
+        "Τέλος_σεζόν_με_αναδρομή_σε_επεισόδια_100-200_(Guest_Chrisanthi_Demetriou).txt",
+        "Τα_αέρια_του_Σπ._Κυπριανού.txt",
+        "Τα_αδέλφια_του_ουρανού.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.608373Z",
+      "file_count": 15
+    },
+    "aggregate_019.txt": {
+      "files": [
+        "Τα_μυαλά_στα_πατώματα_Η_τρομακτική_ιστορία_των_Mayhem_(με_1001_Τρόποι_Για_Να_Πεθάνεις_podcast).txt",
+        "Τζοόυνσταουν_Αναπάντητα_ερωτήματα.txt",
+        "Της_φυλακής_ο_ράπερ_(Guest_Storyteller_Christos_Aspris).txt",
+        "Τι_να_ΜΗΝ_κάνεις_όταν_σου_κάτσει_το_λαχείο_(Guest_Panayiotis_Kyriakou).txt",
+        "Το_Ακάκι_και_η_μάχη_του_Ρέινμποου.txt",
+        "Το_αλκοολικοσαταναρχαιολογικοψευτομεγαλοφυες_μαγικό_φίλτρο_του_Τζον_Πέμπερτον_(Live_at_Satirikon_sponsored_by_LEON).txt",
+        "Το_αντι-αραβικό_πογκρόμ_της_Λεμεσού.txt",
+        "Το_νησί_του_Δρ._Μορώ_(Live_at_Theatro_Dentro).txt",
+        "Το_πιο_διαβολικό_βιβλίο_που_γράφτηκε_ποτέ_(Reupload).txt",
+        "Το_πολύ_μέχρι_πιο_κάτω_Η_ιστορία_της_πτήσης_Air_Canada_143.txt",
+        "Το_τελευταίο_στρατόπεδο_συγκέντρωσης.txt",
+        "Τρόμος_και_αίμα_στο_νερό_Η_ιστορία_του_USS_Indianapolis.txt",
+        "Τόνι_Σπιλότρο_Ο_διασημότερος_μαφιόζος_που_(δεν)_ξέρεις.txt",
+        "Υποσημείωση_9_Live_stream_hate_comments_και_Serenada.txt",
+        "Υποσημείωση_Body_slams_ενυδατικές_και_Παπακωνσταντίνου.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.615491Z",
+      "file_count": 15
+    },
+    "aggregate_020.txt": {
+      "files": [
+        "Υποσημείωση_Hey_now_Im_a_rock_star.txt",
+        "Υποσημείωση_Im_so_so_sorry.txt",
+        "Υποσημείωση_The_beacons_are_lit_HistoriCon_calls_for_your_aid.txt",
+        "Υποσημείωση_White_knight_διαδικασία_για_βιβλία_και_ανακοίνωση.txt",
+        "Υποσημείωση_Για_όλα_φταίω_εγώ.txt",
+        "Υποσημείωση_Επεισόδιο_200_Πάολο_Κοέλιο_και_νέο_φορματ.txt",
+        "Υποσημείωση_Νοσοκομεία_γιατροί_και_το_χειρότερο_αστείο_του_κόσμου.txt",
+        "ΥστέριΚων_(με_Παύλο_Παύλιδη).txt",
+        "ΥστεριΚων_(Με_Ανδρέα_Φυλακτού).txt",
+        "ΥστεριΚων_(Με_Αντρέα_Φυλακτού).txt",
+        "ΥστεριΚων_(με_Αντρέα_Splash_Κυριάκου).txt",
+        "ΥστεριΚων_(με_Αντρεα_Splash_Κυριάκου).txt",
+        "Φρανκ_Φίγκελ_Ο_πιο_διάσημος_ναύτης_του_κόσμου.txt",
+        "Φόρμουλα_1_και_όργια_όλο_Νάζι_(Guest_Storyteller_Andreas_Theopemptou).txt",
+        "Χένρι_Κίσινγκερ_(Μέρος_Ά)_Ο_χασάπης_της_Καμποτίας.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.624345Z",
+      "file_count": 15
+    },
+    "aggregate_021.txt": {
+      "files": [
+        "Χένρι_Κίσινγκερ_(Μέρος_Β)_Το_χειρότερο_ταξιδιωτικό_γραφείο_στον_κόσμο.txt",
+        "Χένρι_Κίσινγκερ_(Μέρος_Γ)_Υπουργός_Σέξωτερικών.txt",
+        "Χένρι_Κίσσινγκερ_(Μέρος_Δ)_Το_άγγιγμα_του_Μύγα.txt",
+        "Χίροο_Ονόντα_Ο_στρατιώτης_που_αρνιόταν_να_παραδοθεί.txt",
+        "Χοακίν_Μουριέτα_Ο_άνθρωπος_ο_θρύλος_η_μάσκα.txt",
+        "Ψυλλίδης_και_Ρε_Αλέξης_Οι_επαναστάσεις_του_Μεσαίωνα.txt"
+      ],
+      "created_at": "2026-06-22T11:47:31.627817Z",
+      "file_count": 6
+    }
+  },
+  "unprocessed": []
+}
