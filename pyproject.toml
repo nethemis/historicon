@@ -11,18 +11,12 @@ dependencies = [
     "uvicorn>=0.27.0",
     "feedparser>=6.0.10",
     "requests>=2.31.0",
-    "deepgram-sdk>=3.0.0",
     "pydub>=0.25.1",
     "chromadb>=0.4.0",
     "sentence-transformers>=2.2.0",
     "numpy>=1.24.0",
-    "torch>=2.0.0",
-    "mlx-whisper>=0.4.3",
-    "silero-vad>=6.2.0",
-    "torchcodec>=0.10.0",
     "transformers>=5.2.0",
     "pysbd>=0.3.4",
-    "librosa>=0.11.0",
     "fastapi>=0.136.1",
     "httpx[asyncio]>=0.28.1",
     # OpenTelemetry
@@ -32,6 +26,8 @@ dependencies = [
     "opentelemetry-instrumentation-httpx>=0.45.0",
     "opentelemetry-instrumentation-requests>=0.45.0",
     "opentelemetry-instrumentation-starlette>=0.45.0",
+    "label-studio>=1.23.0",
+    "elevenlabs>=2.68.0",
 ]
 
 [project.optional-dependencies]
@@ -40,6 +36,13 @@ dev = [
     "pytest-asyncio>=0.23.0",
     "pytest-cov>=4.1.0",
     "pydantic-evals>=0.1.0",
+]
+pipeline = [
+    "deepgram-sdk>=3.0.0",
+    "silero-vad>=6.2.0",
+    "torchcodec>=0.10.0",
+    "librosa>=0.11.0",
+    "elevenlabs>=1.0.0",
 ]
 
 [build-system]

@@ -4,6 +4,8 @@
 Stages (in order):
   1. download    — Patreon RSS → audio in inputs/                (needs PATREON_RSS_TOKEN)
   2. transcribe  — Audio → Greek transcripts with Deepgram        (needs DEEPGRAM_API_KEY)
+                  → transcripts_deepgram/. ElevenLabs transcripts (transcripts_elevenlabs/)
+                  are produced separately via scripts/transcribe_elevenlabs.py
   3. preprocess  — Clean speaker labels / headers / intro music
   4. embeddings  — Index processed transcripts into ChromaDB
 

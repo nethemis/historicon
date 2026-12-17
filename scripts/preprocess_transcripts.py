@@ -348,8 +348,8 @@ def main():
     parser.add_argument(
         "--input-dir",
         type=Path,
-        default=Path("transcripts"),
-        help="Input directory containing transcripts (default: transcripts)",
+        default=Path("transcripts_deepgram"),
+        help="Input directory containing raw Deepgram transcripts (default: transcripts_deepgram)",
     )
     parser.add_argument(
         "--output-dir",

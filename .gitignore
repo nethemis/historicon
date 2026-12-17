@@ -8,11 +8,27 @@ venv/*
 # ChromaDB vector database (can be regenerated)
 chroma_db/*
 
+# Aggregated transcripts (can be regenerated from transcripts_processed)
+transcripts_aggregated/*.txt
+!transcripts_aggregated/manifest.json
+
+# Raw ElevenLabs API JSON responses (~330 MB; .txt transcripts are committed)
+transcripts_elevenlabs/raw/
+
 # Experimental / regenerable artifacts
 greek_whisper/
 model_comparisons/
 outputs/
 screenshots/
+
+# Label Studio generated artifacts
+label_studio/audio_clips/
+label_studio/tasks.json
+label_studio/*.sqlite3
+label_studio/.env
+label_studio/media/
+label_studio/export/
+label_studio/test_data/
 
 # Python cache
 __pycache__/

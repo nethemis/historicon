@@ -34,8 +34,11 @@ class Config(BaseModel):
     transcripts_dir: str = Field(
         description="Directory containing processed transcript files"
     )
-    raw_transcripts_dir: str = Field(
+    deepgram_transcripts_dir: str = Field(
         description="Directory containing raw transcript files from Deepgram"
+    )
+    elevenlabs_transcripts_dir: str = Field(
+        description="Directory containing raw transcript files from ElevenLabs"
     )
     audio_input_dir: str = Field(
         description="Directory containing audio files for transcription"
@@ -111,7 +114,13 @@ def load_config() -> Config:
     # Resolve relative paths against the project root so the running cwd
     # never silently points at a different (empty) chroma_db / transcripts dir.
     project_root = config_path.parent
-    for key in ("chroma_db_dir", "transcripts_dir", "raw_transcripts_dir", "audio_input_dir"):
+    for key in (
+        "chroma_db_dir",
+        "transcripts_dir",
+        "deepgram_transcripts_dir",
+        "elevenlabs_transcripts_dir",
+        "audio_input_dir",
+    ):
         value = config_data.get(key)
         if value and not Path(value).is_absolute():
             config_data[key] = str((project_root / value).resolve())

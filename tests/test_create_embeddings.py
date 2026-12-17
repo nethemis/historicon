@@ -344,8 +344,8 @@ class TestBatchIndexing:
         """Test indexing all transcript files in transcripts directory."""
         from scripts.create_embeddings import index_all_transcripts
 
-        transcripts_dir = Path(__file__).parent.parent / "transcripts"
-        assert transcripts_dir.exists(), "transcripts directory should exist"
+        transcripts_dir = Path(__file__).parent.parent / "transcripts_processed"
+        assert transcripts_dir.exists(), "transcripts_processed directory should exist"
 
         # Mock to avoid actual indexing in tests
         with patch("scripts.create_embeddings.DocumentIndexer") as mock_indexer:

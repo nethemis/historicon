@@ -348,7 +348,8 @@ historicon/
 │   ├── preprocess_transcripts.py    # Clean transcripts
 │   └── create_embeddings.py         # Index for RAG
 ├── inputs/                          # Downloaded audio (gitignored)
-├── transcripts/                     # Raw transcripts with timestamps
+├── transcripts_deepgram/            # Raw Deepgram transcripts with timestamps (committed)
+├── transcripts_elevenlabs/          # Raw ElevenLabs transcripts (txt committed; raw/ JSON gitignored)
 ├── transcripts_processed/           # Cleaned transcripts (committed)
 ├── chroma_db/                       # Vector database (gitignored)
 ├── run_pipeline.py                  # Run all setup scripts
@@ -412,7 +413,7 @@ uv run pytest tests/test_retrieval.py
 - **Model:** Deepgram Nova-3
 - **Language:** Greek (`el`)
 - **Features:** Speaker diarization, timestamps, smart formatting, punctuation
-- **Output:** `transcripts/*.txt` with full text + timestamped sections
+- **Output:** `transcripts_deepgram/*.txt` with full text + timestamped sections
 - **Processing:** Transcripts are then preprocessed (speakers combined, headers removed) and stored in `transcripts_processed/`
 
 ## 🤖 MCP Server

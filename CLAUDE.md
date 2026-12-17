@@ -35,7 +35,7 @@ Required env vars: `DEEPGRAM_API_KEY` (transcription pipeline only). The MCP ser
 
 ## Architecture
 
-**Data flow:** Patreon RSS → `inputs/` (audio, gitignored) → `transcripts/` (raw Deepgram output with timestamps) → `transcripts_processed/` (cleaned, speaker-merged, committed) → `chroma_db/` (vector index, gitignored) → agents.
+**Data flow:** Patreon RSS → `inputs/` (audio, gitignored) → `transcripts_deepgram/` (raw Deepgram output with timestamps; ElevenLabs output from `scripts/transcribe_elevenlabs.py` lives in the parallel `transcripts_elevenlabs/`) → `transcripts_processed/` (cleaned, speaker-merged, committed) → `chroma_db/` (vector index, gitignored) → agents.
 
 **Agents** (`agents/`):
 - `mcp_server.py` — FastMCP server on `:8001` (streamable-http). Exposes 4 tools: `search_documents` (ChromaDB semantic search), `get_transcript_section` (time-range slice), `list_podcast_info_sections`, `get_podcast_info_section`. No LLM inside, no guardrails — returns raw retrieval data for OpenWebUI's chosen model to synthesise.
@@ -79,6 +79,7 @@ System prompt template lives at `openwebui/system_prompt.md`.
 
 - `search_transcripts` (the retrieval path) catches all exceptions and returns an empty `RetrievalResponse` with the error in `summary`. Callers should not rely on exceptions to signal retrieval failure — check `total_results` instead.
 - CrossEncoder logits are unbounded; `RetrievalChunk.score` is sigmoid-normalized into `[0, 1]`. Don't compare scores across different rerankers or models — the sigmoid mapping isn't calibrated.
+- Raw transcript dirs are named after their source (`transcripts_deepgram/`, `transcripts_elevenlabs/`); config keys `deepgram_transcripts_dir` / `elevenlabs_transcripts_dir`. Only the `.txt` files in `transcripts_elevenlabs/` are committed — `transcripts_elevenlabs/raw/` (API JSON, ~330 MB) is gitignored. `preprocess_transcripts.py` currently only handles the Deepgram format.
 - `chroma_db/` and `inputs/` are gitignored; `transcripts_processed/` is committed (it's the source of truth for embeddings).
 - Several scripts (`scripts/vad_transcribe.py`, `scripts/llm_correct.py`, `scripts/model_comparison.py`) and dirs (`greek_whisper/`, `model_comparisons/`) are experimental Whisper/LoRA/correction work, untracked and not wired into `run_pipeline.py`.
 - `check_on_topic` and `check_grounding` both load `MoritzLaurer/mDeBERTa-v3-base-mnli-xnli` (~280 MB) lazily via `get_classifier()` (`@lru_cache(maxsize=1)`) on the first call to the guardrails server. Tests must mock `agents.guardrails.get_classifier` to avoid triggering this download. Call `get_classifier.cache_clear()` in tests that patch the underlying loader.
