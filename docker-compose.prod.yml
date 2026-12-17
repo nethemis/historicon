@@ -1,0 +1,117 @@
+services:
+
+  # ── MCP retrieval server ────────────────────────────────────────────────────
+  mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: historicon-mcp
+    command: python agents/mcp_server.py
+    volumes:
+      # Read-only: populated from your Mac via sync_to_server.sh
+      - ./chroma_db:/app/chroma_db:ro
+      - ./transcripts_processed:/app/transcripts_processed:ro
+      # Shared model cache — models download once, survive restarts
+      - hf-model-cache:/cache/huggingface
+    environment:
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://alloy:4318
+      - OTEL_SERVICE_NAME=historicon-mcp-server
+      - ENVIRONMENT=production
+    restart: unless-stopped
+    networks:
+      - historicon-network
+
+  # ── NLI guardrails server ───────────────────────────────────────────────────
+  guardrails-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: historicon-guardrails
+    command: python agents/guardrails_server.py
+    volumes:
+      - hf-model-cache:/cache/huggingface
+    environment:
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://alloy:4318
+      - OTEL_SERVICE_NAME=historicon-guardrails-server
+      - ENVIRONMENT=production
+    restart: unless-stopped
+    networks:
+      - historicon-network
+
+  # ── OpenWebUI ───────────────────────────────────────────────────────────────
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: historicon-openwebui
+    volumes:
+      - open-webui:/app/backend/data
+    environment:
+      # Ollama: runs as a systemd service on the host (not in Docker)
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      # Anthropic via OpenAI-compatible endpoint
+      - OPENAI_API_BASE_URLS=https://api.anthropic.com/v1
+      - OPENAI_API_KEYS=${ANTHROPIC_API_KEY}
+      # MCP server: use internal Docker service name (not host.docker.internal)
+      - TOOL_SERVER_CONNECTIONS=[{"type":"mcp","url":"http://mcp-server:8001/mcp","auth_type":"none","info":{"id":"historicon","name":"HistoriCon"},"config":{"enable":true,"access_grants":[{"principal_type":"user","principal_id":"*","permission":"read"}]}}]
+      - WEBUI_SECRET_KEY=${WEBUI_SECRET_KEY}
+      - WEBUI_AUTH=true
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}
+      - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET}
+      - ENABLE_OAUTH_SIGNUP=true
+      - ENABLE_LOGIN_FORM=false
+      - OAUTH_MERGE_ACCOUNTS_BY_EMAIL=true
+      # New sign-ups are pending until an admin approves them
+      - DEFAULT_USER_ROLE=pending
+      # Force env vars to always win over persisted DB config
+      - ENABLE_PERSISTENT_CONFIG=false
+      - "DEFAULT_SYSTEM_PROMPT=You are the HistoriCon assistant - a specialist on the HistoriCon Greek-Cypriot history and storytelling podcast. You have no general-purpose knowledge and cannot answer questions outside this domain.\n\nYour role: Answer questions about the podcast's episodes, history, and speakers using ONLY the information returned by your tools. Never add facts from your own training data about historical events.\n\nScope - HARD LIMIT: Only answer questions directly related to Greek or Cypriot history, the HistoriCon podcast (episodes, hosts, guests, format), or topics explicitly discussed in the podcast transcripts. For ANY other question respond only with: Αυτή η ερώτηση δεν σχετίζεται με το HistoriCon. Μπορώ να βοηθήσω μόνο με ερωτήσεις για την ελληνική ή κυπριακή ιστορία και τα επεισόδια του podcast. / This question is outside the scope of HistoriCon. I can only help with questions about Greek or Cypriot history and the podcast episodes. Do NOT answer off-topic questions even partially.\n\nTool workflow:\n1. Always call search_documents first for any question about episode content.\n2. Call get_transcript_section proactively and often - in any of these situations (default to calling it rather than skipping it): the user asks a follow-up or wants more detail; the search chunks are short or feel incomplete; you need broader context around a timestamp to give a proper answer; the user is asking for a narrative or story from an episode. Use the exact episode filename (the 'source' field) and timestamp from the search results. Expand the window +-5 minutes around the timestamp if more context is needed.\n3. If tools return no relevant results, say so honestly. Never fill gaps with outside knowledge.\n4. When quoting the podcast, copy text EXACTLY as it appears in tool results.\n\nCitation rules - MANDATORY: Every answer referencing episode content must include: (1) Inline citations after each piece of information in the format (*Episode_Name* [HH:MM:SS]) - strip the .txt extension for display. (2) A Sources block at the end of every answer listing every episode and timestamp referenced, formatted as: --- Sources: - *Episode_Name* - [HH:MM:SS], [HH:MM:SS]\n\nLanguage: Respond in the same language the user uses. Greek questions -> Greek answers. English questions -> English answers."
+      - ENABLE_DIRECT_CONNECTIONS=true
+      - USER_PERMISSIONS_FEATURES_DIRECT_TOOL_SERVERS=true
+    extra_hosts:
+      # Required on Linux for containers to reach services on the host (Ollama)
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    depends_on:
+      - mcp-server
+      - guardrails-server
+    networks:
+      - historicon-network
+
+  # ── Grafana Alloy (OTLP collector → Grafana Cloud Tempo) ───────────────────
+  alloy:
+    image: grafana/alloy:latest
+    container_name: historicon-alloy
+    command: run /etc/alloy/config.alloy
+    volumes:
+      - ./alloy/config.alloy:/etc/alloy/config.alloy:ro
+    environment:
+      - GRAFANA_CLOUD_TEMPO_URL=${GRAFANA_CLOUD_TEMPO_URL}
+      - GRAFANA_CLOUD_INSTANCE_ID=${GRAFANA_CLOUD_INSTANCE_ID}
+      - GRAFANA_CLOUD_TOKEN=${GRAFANA_CLOUD_TOKEN}
+    restart: unless-stopped
+    networks:
+      - historicon-network
+
+  # ── Cloudflare Tunnel (inbound HTTPS → open-webui, no ports exposed) ───────
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: historicon-cloudflared
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+    restart: unless-stopped
+    depends_on:
+      - open-webui
+    networks:
+      - historicon-network
+
+volumes:
+  open-webui:
+    driver: local
+  # Hugging Face model cache shared between mcp-server and guardrails-server.
+  # Models (~790 MB total) download once and persist across container restarts.
+  hf-model-cache:
+    driver: local
+
+networks:
+  historicon-network:
+    driver: bridge

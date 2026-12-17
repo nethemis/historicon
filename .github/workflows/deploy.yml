@@ -1,0 +1,64 @@
+name: Deploy to production
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy to Hetzner CAX21
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          ANTHROPIC_API_KEY:        ${{ secrets.ANTHROPIC_API_KEY }}
+          OLLAMA_API_KEY:           ${{ secrets.OLLAMA_API_KEY }}
+          GOOGLE_CLIENT_ID:         ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET:     ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          WEBUI_SECRET_KEY:         ${{ secrets.WEBUI_SECRET_KEY }}
+          CLOUDFLARE_TUNNEL_TOKEN:  ${{ secrets.CLOUDFLARE_TUNNEL_TOKEN }}
+          GRAFANA_CLOUD_TEMPO_URL:  ${{ secrets.GRAFANA_CLOUD_TEMPO_URL }}
+          GRAFANA_CLOUD_INSTANCE_ID: ${{ secrets.GRAFANA_CLOUD_INSTANCE_ID }}
+          GRAFANA_CLOUD_TOKEN:      ${{ secrets.GRAFANA_CLOUD_TOKEN }}
+        with:
+          host:     ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key:      ${{ secrets.SERVER_SSH_KEY }}
+          # Secrets are injected as env vars into the SSH session — not
+          # interpolated into the script string — so special characters are safe.
+          envs: >
+            ANTHROPIC_API_KEY,
+            OLLAMA_API_KEY,
+            GOOGLE_CLIENT_ID,
+            GOOGLE_CLIENT_SECRET,
+            WEBUI_SECRET_KEY,
+            CLOUDFLARE_TUNNEL_TOKEN,
+            GRAFANA_CLOUD_TEMPO_URL,
+            GRAFANA_CLOUD_INSTANCE_ID,
+            GRAFANA_CLOUD_TOKEN
+          script: |
+            set -euo pipefail
+            cd ~/historicon
+
+            # Write .env from injected env vars.
+            # printf '%s' handles values that contain quotes, newlines, or $-signs.
+            {
+              printf 'ANTHROPIC_API_KEY=%s\n'         "$ANTHROPIC_API_KEY"
+              printf 'OLLAMA_API_KEY=%s\n'            "$OLLAMA_API_KEY"
+              printf 'GOOGLE_CLIENT_ID=%s\n'          "$GOOGLE_CLIENT_ID"
+              printf 'GOOGLE_CLIENT_SECRET=%s\n'      "$GOOGLE_CLIENT_SECRET"
+              printf 'WEBUI_SECRET_KEY=%s\n'          "$WEBUI_SECRET_KEY"
+              printf 'CLOUDFLARE_TUNNEL_TOKEN=%s\n'   "$CLOUDFLARE_TUNNEL_TOKEN"
+              printf 'GRAFANA_CLOUD_TEMPO_URL=%s\n'   "$GRAFANA_CLOUD_TEMPO_URL"
+              printf 'GRAFANA_CLOUD_INSTANCE_ID=%s\n' "$GRAFANA_CLOUD_INSTANCE_ID"
+              printf 'GRAFANA_CLOUD_TOKEN=%s\n'       "$GRAFANA_CLOUD_TOKEN"
+            } > .env
+            chmod 600 .env
+
+            git pull origin main
+
+            docker compose -f docker-compose.prod.yml up -d --build --remove-orphans
+
+            # Remove dangling images left behind by the build
+            docker image prune -f
